@@ -1,2 +1,7 @@
 allowBuilds:
   esbuild: true
+
+# GHSA-p9q2-3w37-w9wr and GHSA-69rp-mmxg-f33g. Remove once these fixes reach seven days on January 2, 2027 (Seoul).
+minimumReleaseAgeExclude:
+  - minimatch@11.0.26
+  - '@isaacs/nonrecursive-glob-match@1.1.13'
